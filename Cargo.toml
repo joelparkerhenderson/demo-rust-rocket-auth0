@@ -3,6 +3,7 @@ name = "demo_rust_rocket_auth0"
 version = "0.1.0"
 authors = ["Joel Parker Henderson <joel@joelparkerhenderson.com>"]
 edition = "2018"
+rust-version = "1.99"
 license = "GPL2"
 homepage = "https://github.com/joelparkerhenderson/demo_rust_rocket_auth0"
 repository = "https://github.com/joelparkerhenderson/demo_rust_rocket_auth0"
